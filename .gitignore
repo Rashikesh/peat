@@ -1,0 +1,16 @@
+# Disk images & model weights
+*.img
+*.gguf
+
+# Compiled binaries & downloaded tarballs
+quant-init
+*.tar.gz
+*.o
+
+# Upstream source trees
+linux-6.12.123/
+llama.cpp/
+wpa_supplicant-2.11/
+
+# Wi-Fi secrets
+wpa_supplicant.conf
